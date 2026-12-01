@@ -1,0 +1,1 @@
+# e-ticaret-siparis-yonetimi-hafta1
